@@ -1,0 +1,48 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT License"
+
+[[mods]]
+modId="the_deep_void"
+version="1.97.1"
+displayName="The Deep Void"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/the-deep-void"
+logoFile="logo.png"
+credits="Created using mod maker MCreator - https://mcreator.net/about"
+authors="Sombrius"
+description="The Deep Void adds a new creepy dimension for you to explore with tons of new content centered around a desolate and forgotten Void."
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.the_deep_void]]
+    modId="neoforge"
+    type="required"
+    versionRange="[20.6.117,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.the_deep_void]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.20.6]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+[[dependencies.the_deep_void]]
+    modId="geckolib"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.the_deep_void]]
+    modId="jei"
+    type="optional"
+    versionRange="[0,)"
+    ordering="NONE"
+    side="BOTH"
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

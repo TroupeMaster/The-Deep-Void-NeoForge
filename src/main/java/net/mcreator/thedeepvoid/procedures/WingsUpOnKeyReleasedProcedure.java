@@ -1,0 +1,24 @@
+package net.mcreator.thedeepvoid.procedures;
+
+import net.minecraft.world.item.component.CustomData;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.core.component.DataComponents;
+
+import net.mcreator.thedeepvoid.init.TheDeepVoidModItems;
+
+public class WingsUpOnKeyReleasedProcedure {
+	public static void execute(Entity entity) {
+		if (entity == null)
+			return;
+		if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.CHEST) : ItemStack.EMPTY).getItem() == TheDeepVoidModItems.FLY_WINGS_FLY_CHESTPLATE.get()) {
+			{
+				final String _tagName = "up";
+				final boolean _tagValue = false;
+				CustomData.update(DataComponents.CUSTOM_DATA, (entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.CHEST) : ItemStack.EMPTY), tag -> tag.putBoolean(_tagName, _tagValue));
+			}
+		}
+	}
+}

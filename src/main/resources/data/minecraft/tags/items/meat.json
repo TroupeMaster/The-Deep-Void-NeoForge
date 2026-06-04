@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "the_deep_void:cooked_void_fly_maggot",
+    "the_deep_void:cooked_lamprey",
+    "the_deep_void:lamprey",
+    "the_deep_void:bone_crawler_embryo",
+    "the_deep_void:void_fly_maggot",
+    "the_deep_void:void_fly",
+    "the_deep_void:cooked_eyefish",
+    "the_deep_void:eyefish",
+    "the_deep_void:cooked_bloatfish",
+    "the_deep_void:bloatfish",
+    "the_deep_void:cooked_pusfish",
+    "the_deep_void:pusfish",
+    "the_deep_void:cooked_bloodfin",
+    "the_deep_void:bloodfin",
+    "the_deep_void:cooked_rotfish",
+    "the_deep_void:rotfish",
+    "the_deep_void:cooked_voidfish",
+    "the_deep_void:voidfish",
+    "the_deep_void:eyeball"
+  ]
+}

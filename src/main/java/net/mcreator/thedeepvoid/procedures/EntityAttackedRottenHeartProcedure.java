@@ -1,0 +1,61 @@
+package net.mcreator.thedeepvoid.procedures;
+
+import net.neoforged.neoforge.event.entity.living.LivingAttackEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.bus.api.ICancellableEvent;
+import net.neoforged.bus.api.Event;
+
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.core.registries.Registries;
+
+import net.mcreator.thedeepvoid.init.TheDeepVoidModMobEffects;
+
+import javax.annotation.Nullable;
+
+@EventBusSubscriber
+public class EntityAttackedRottenHeartProcedure {
+	@SubscribeEvent
+	public static void onEntityAttacked(LivingAttackEvent event) {
+		if (event.getEntity() != null) {
+			execute(event, event.getEntity().level(), event.getSource(), event.getEntity(), event.getSource().getEntity(), event.getAmount());
+		}
+	}
+
+	public static void execute(LevelAccessor world, DamageSource damagesource, Entity entity, Entity sourceentity, double amount) {
+		execute(null, world, damagesource, entity, sourceentity, amount);
+	}
+
+	private static void execute(@Nullable Event event, LevelAccessor world, DamageSource damagesource, Entity entity, Entity sourceentity, double amount) {
+		if (damagesource == null || entity == null || sourceentity == null)
+			return;
+		if (sourceentity instanceof LivingEntity _livEnt0 && _livEnt0.hasEffect(TheDeepVoidModMobEffects.ROTTEN_HEART)) {
+			if (event instanceof ICancellableEvent _cancellable) {
+				_cancellable.setCanceled(true);
+			}
+			if (sourceentity instanceof LivingEntity _entity)
+				_entity.removeEffect(TheDeepVoidModMobEffects.ROTTEN_HEART);
+			if (sourceentity instanceof LivingEntity _entity)
+				_entity.removeEffect(MobEffects.INVISIBILITY);
+			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 80, 0));
+			if (!damagesource.is(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("the_deep_void:rotten")))) {
+				entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("the_deep_void:rotten"))), sourceentity),
+						(float) (amount * 1.5));
+			}
+		}
+		if (sourceentity instanceof LivingEntity _livEnt7 && _livEnt7.hasEffect(TheDeepVoidModMobEffects.VANISH)) {
+			if (sourceentity instanceof LivingEntity _entity)
+				_entity.removeEffect(TheDeepVoidModMobEffects.VANISH);
+			if (sourceentity instanceof LivingEntity _entity)
+				_entity.removeEffect(MobEffects.INVISIBILITY);
+		}
+	}
+}
