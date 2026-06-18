@@ -1,0 +1,25 @@
+
+package net.mcreator.thedeepvoid.potion;
+
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.effect.MobEffectCategory;
+import net.minecraft.world.effect.MobEffect;
+
+import net.mcreator.thedeepvoid.procedures.BrainFogOnEffectActiveTickProcedure;
+
+public class BrainFogMobEffect extends MobEffect {
+	public BrainFogMobEffect() {
+		super(MobEffectCategory.NEUTRAL, -4339201);
+	}
+
+	@Override
+	public boolean shouldApplyEffectTickThisTick(int duration, int amplifier) {
+		return true;
+	}
+
+	@Override
+	public boolean applyEffectTick(LivingEntity entity, int amplifier) {
+		BrainFogOnEffectActiveTickProcedure.execute(entity);
+		return super.applyEffectTick(entity, amplifier);
+	}
+}

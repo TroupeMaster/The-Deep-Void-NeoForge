@@ -6,11 +6,11 @@
     "the_deep_void:block_of_bone_pile",
     "the_deep_void:ash_block",
     "the_deep_void:porous_flesh",
-    "the_deep_void:block_of_skull_pile",
-    "the_deep_void:void_blossom",
-    "the_deep_void:hard_flesh_block",
     "the_deep_void:ancient_deepslate",
+    "the_deep_void:block_of_skull_pile",
     "minecraft:deepslate",
-    "the_deep_void:mossy_bone_pile"
+    "the_deep_void:void_blossom",
+    "the_deep_void:mossy_bone_pile",
+    "the_deep_void:hard_flesh_block"
   ]
 }

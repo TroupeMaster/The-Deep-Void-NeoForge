@@ -27,9 +27,6 @@ public class CreepOMeterItemInHandTickProcedure {
 				if (entity instanceof Player _player && !_player.level().isClientSide())
 					_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).StalkerCount)), true);
 			}
-		} else {
-			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).hallucinateHurt)), true);
 		}
 	}
 }

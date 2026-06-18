@@ -66,5 +66,12 @@ public class PainKillerEntityHurtProcedure {
 							(int) ((entity instanceof LivingEntity _livEnt && _livEnt.hasEffect(TheDeepVoidModMobEffects.PAIN_KILLER) ? _livEnt.getEffect(TheDeepVoidModMobEffects.PAIN_KILLER).getAmplifier() : 0) - 1)));
 			}
 		}
+		if (entity instanceof LivingEntity _livEnt17 && _livEnt17.hasEffect(TheDeepVoidModMobEffects.TRIBUTE_TO_THE_VOID) && !damagesource.is(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("the_deep_void:tribute")))
+				&& sourceentity instanceof LivingEntity) {
+			if (event instanceof ICancellableEvent _cancellable) {
+				_cancellable.setCanceled(true);
+			}
+			entity.hurt(new DamageSource(world.registryAccess().registryOrThrow(Registries.DAMAGE_TYPE).getHolderOrThrow(ResourceKey.create(Registries.DAMAGE_TYPE, new ResourceLocation("the_deep_void:tribute"))), sourceentity), (float) (amount * 2));
+		}
 	}
 }

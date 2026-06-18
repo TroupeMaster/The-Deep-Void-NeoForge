@@ -124,6 +124,7 @@ import net.mcreator.thedeepvoid.item.SaturationNeedleItem;
 import net.mcreator.thedeepvoid.item.SacredVoidriumItem;
 import net.mcreator.thedeepvoid.item.SacredCinnabarItem;
 import net.mcreator.thedeepvoid.item.RustyClawsItem;
+import net.mcreator.thedeepvoid.item.RuneOfVoidItem;
 import net.mcreator.thedeepvoid.item.RoughVoidriumItem;
 import net.mcreator.thedeepvoid.item.RottenSwordItem;
 import net.mcreator.thedeepvoid.item.RottenShovelItem;
@@ -1287,6 +1288,7 @@ public class TheDeepVoidModItems {
 	public static final DeferredHolder<Item, Item> CHAIN_GAUNTLET = REGISTRY.register("chain_gauntlet", ChainGauntletItem::new);
 	public static final DeferredHolder<Item, Item> STRENGTH_NEEDLE = REGISTRY.register("strength_needle", StrengthNeedleItem::new);
 	public static final DeferredHolder<Item, Item> WEAKNESS_NEEDLE = REGISTRY.register("weakness_needle", WeaknessNeedleItem::new);
+	public static final DeferredHolder<Item, Item> RUNE_OF_VOID = REGISTRY.register("rune_of_void", RuneOfVoidItem::new);
 
 	// Start of user code block custom items
 	// End of user code block custom items

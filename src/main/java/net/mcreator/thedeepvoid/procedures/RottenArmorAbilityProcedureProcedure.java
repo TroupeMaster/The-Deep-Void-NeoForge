@@ -34,7 +34,7 @@ public class RottenArmorAbilityProcedureProcedure {
 				_vars.syncPlayerVariables(entity);
 			}
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).RottenArmorAbility)), true);
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).RottenArmorAbility))), true);
 		}
 		if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).VoidCloakAbility != 0) {
 			{
@@ -43,7 +43,7 @@ public class RottenArmorAbilityProcedureProcedure {
 				_vars.syncPlayerVariables(entity);
 			}
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).VoidCloakAbility)), true);
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).VoidCloakAbility))), true);
 		}
 		if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).flesh_roar != 0) {
 			{
@@ -52,7 +52,7 @@ public class RottenArmorAbilityProcedureProcedure {
 				_vars.syncPlayerVariables(entity);
 			}
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).flesh_roar)), true);
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).flesh_roar))), true);
 		}
 		if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).allseeingArmor != 0) {
 			{
@@ -61,7 +61,7 @@ public class RottenArmorAbilityProcedureProcedure {
 				_vars.syncPlayerVariables(entity);
 			}
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).allseeingArmor)), true);
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).allseeingArmor))), true);
 		}
 		if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).weaverBoots != 0) {
 			{
@@ -70,7 +70,7 @@ public class RottenArmorAbilityProcedureProcedure {
 				_vars.syncPlayerVariables(entity);
 			}
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).weaverBoots)), true);
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).weaverBoots))), true);
 		}
 		if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).voidriumTeleport != 0) {
 			{
@@ -79,7 +79,7 @@ public class RottenArmorAbilityProcedureProcedure {
 				_vars.syncPlayerVariables(entity);
 			}
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).voidriumTeleport)), true);
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).voidriumTeleport))), true);
 		}
 		if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).hunterArmorAbility != 0) {
 			{
@@ -88,7 +88,7 @@ public class RottenArmorAbilityProcedureProcedure {
 				_vars.syncPlayerVariables(entity);
 			}
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).hunterArmorAbility)), true);
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).hunterArmorAbility))), true);
 		}
 		if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).vultureArmorAbility != 0) {
 			{
@@ -97,7 +97,7 @@ public class RottenArmorAbilityProcedureProcedure {
 				_vars.syncPlayerVariables(entity);
 			}
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).vultureArmorAbility)), true);
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).vultureArmorAbility))), true);
 		}
 		if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).gunslingerArmorAbility != 0) {
 			{
@@ -106,7 +106,7 @@ public class RottenArmorAbilityProcedureProcedure {
 				_vars.syncPlayerVariables(entity);
 			}
 			if (entity instanceof Player _player && !_player.level().isClientSide())
-				_player.displayClientMessage(Component.literal(("" + entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).gunslingerArmorAbility)), true);
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).gunslingerArmorAbility))), true);
 		}
 	}
 }
