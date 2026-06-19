@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "the_deep_void:cobbled_ancient_deepslate"
+    },
+    {
+      "item": "the_deep_void:cobbled_ancient_deepslate"
+    },
+    {
+      "item": "the_deep_void:bismuth"
+    },
+    {
+      "item": "the_deep_void:cobbled_ancient_deepslate"
+    },
+    {
+      "item": "the_deep_void:cobbled_ancient_deepslate"
+    }
+  ],
+  "result": {
+    "id": "the_deep_void:mending_stone",
+    "count": 1
+  }
+}

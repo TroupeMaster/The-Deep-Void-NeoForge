@@ -95,6 +95,17 @@ public class GluttonBlockHopperProcedure {
 				}
 			}.getItemStack(world, BlockPos.containing(x, y, z), 0)).is(ItemTags.create(new ResourceLocation("the_deep_void:glutton_end")))) {
 				GluttonBlockHopperItemEnterProcedure.execute(world, x, y, z, "/loot spawn ~ ~ ~ loot the_deep_void:blocks/glutton_end");
+			} else if ((new Object() {
+				public ItemStack getItemStack(LevelAccessor world, BlockPos pos, int slotid) {
+					if (world instanceof ILevelExtension _ext) {
+						IItemHandler _itemHandler = _ext.getCapability(Capabilities.ItemHandler.BLOCK, pos, null);
+						if (_itemHandler != null)
+							return _itemHandler.getStackInSlot(slotid).copy();
+					}
+					return ItemStack.EMPTY;
+				}
+			}.getItemStack(world, BlockPos.containing(x, y, z), 0)).is(ItemTags.create(new ResourceLocation("the_deep_void:glutton_givexp")))) {
+				GluttonBlockHopperItemEnterProcedure.execute(world, x, y, z, "bossLoot");
 			} else {
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {

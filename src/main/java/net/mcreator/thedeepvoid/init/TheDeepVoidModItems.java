@@ -180,6 +180,7 @@ import net.mcreator.thedeepvoid.item.MistedBoneItem;
 import net.mcreator.thedeepvoid.item.MisanthropyItem;
 import net.mcreator.thedeepvoid.item.MisanthropicHivemindTreasureBagItem;
 import net.mcreator.thedeepvoid.item.MimicDollItem;
+import net.mcreator.thedeepvoid.item.MendingStoneItem;
 import net.mcreator.thedeepvoid.item.LurkingMusicDiscItem;
 import net.mcreator.thedeepvoid.item.LiquidVoidItem;
 import net.mcreator.thedeepvoid.item.LiquidIchorItem;
@@ -253,6 +254,7 @@ import net.mcreator.thedeepvoid.item.EyefishItem;
 import net.mcreator.thedeepvoid.item.EyeballSoupItem;
 import net.mcreator.thedeepvoid.item.EyeballItem;
 import net.mcreator.thedeepvoid.item.EyeShieldItem;
+import net.mcreator.thedeepvoid.item.ExperienceOrbsItem;
 import net.mcreator.thedeepvoid.item.ExecutionerSwordItem;
 import net.mcreator.thedeepvoid.item.EverhungryFleshGloveItem;
 import net.mcreator.thedeepvoid.item.EsotericTomeItem;
@@ -1289,6 +1291,8 @@ public class TheDeepVoidModItems {
 	public static final DeferredHolder<Item, Item> STRENGTH_NEEDLE = REGISTRY.register("strength_needle", StrengthNeedleItem::new);
 	public static final DeferredHolder<Item, Item> WEAKNESS_NEEDLE = REGISTRY.register("weakness_needle", WeaknessNeedleItem::new);
 	public static final DeferredHolder<Item, Item> RUNE_OF_VOID = REGISTRY.register("rune_of_void", RuneOfVoidItem::new);
+	public static final DeferredHolder<Item, Item> MENDING_STONE = REGISTRY.register("mending_stone", MendingStoneItem::new);
+	public static final DeferredHolder<Item, Item> EXPERIENCE_ORBS = REGISTRY.register("experience_orbs", ExperienceOrbsItem::new);
 
 	// Start of user code block custom items
 	// End of user code block custom items
