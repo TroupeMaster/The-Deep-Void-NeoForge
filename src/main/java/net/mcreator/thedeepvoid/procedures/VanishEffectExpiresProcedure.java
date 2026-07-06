@@ -39,12 +39,22 @@ public class VanishEffectExpiresProcedure {
 					_living.setItemSlot(EquipmentSlot.HEAD, entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).saveArmor3);
 				}
 			}
+			{
+				TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+				_vars.saveArmor3 = ItemStack.EMPTY;
+				_vars.syncPlayerVariables(entity);
+			}
 		} else {
 			if (world instanceof ServerLevel _level) {
 				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).saveArmor3);
 				entityToSpawn.setPickUpDelay(20);
 				entityToSpawn.setUnlimitedLifetime();
 				_level.addFreshEntity(entityToSpawn);
+			}
+			{
+				TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+				_vars.saveArmor3 = ItemStack.EMPTY;
+				_vars.syncPlayerVariables(entity);
 			}
 		}
 		if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.CHEST) : ItemStack.EMPTY).getItem() == ItemStack.EMPTY.getItem()) {
@@ -57,12 +67,22 @@ public class VanishEffectExpiresProcedure {
 					_living.setItemSlot(EquipmentSlot.CHEST, entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).saveArmor2);
 				}
 			}
+			{
+				TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+				_vars.saveArmor2 = ItemStack.EMPTY;
+				_vars.syncPlayerVariables(entity);
+			}
 		} else {
 			if (world instanceof ServerLevel _level) {
 				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).saveArmor2);
 				entityToSpawn.setPickUpDelay(20);
 				entityToSpawn.setUnlimitedLifetime();
 				_level.addFreshEntity(entityToSpawn);
+			}
+			{
+				TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+				_vars.saveArmor2 = ItemStack.EMPTY;
+				_vars.syncPlayerVariables(entity);
 			}
 		}
 		if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.LEGS) : ItemStack.EMPTY).getItem() == ItemStack.EMPTY.getItem()) {
@@ -75,12 +95,22 @@ public class VanishEffectExpiresProcedure {
 					_living.setItemSlot(EquipmentSlot.LEGS, entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).saveArmor1);
 				}
 			}
+			{
+				TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+				_vars.saveArmor1 = ItemStack.EMPTY;
+				_vars.syncPlayerVariables(entity);
+			}
 		} else {
 			if (world instanceof ServerLevel _level) {
 				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).saveArmor1);
 				entityToSpawn.setPickUpDelay(20);
 				entityToSpawn.setUnlimitedLifetime();
 				_level.addFreshEntity(entityToSpawn);
+			}
+			{
+				TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+				_vars.saveArmor1 = ItemStack.EMPTY;
+				_vars.syncPlayerVariables(entity);
 			}
 		}
 		if ((entity instanceof LivingEntity _entGetArmor ? _entGetArmor.getItemBySlot(EquipmentSlot.FEET) : ItemStack.EMPTY).getItem() == ItemStack.EMPTY.getItem()) {
@@ -93,6 +123,11 @@ public class VanishEffectExpiresProcedure {
 					_living.setItemSlot(EquipmentSlot.FEET, entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).saveArmor0);
 				}
 			}
+			{
+				TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+				_vars.saveArmor0 = ItemStack.EMPTY;
+				_vars.syncPlayerVariables(entity);
+			}
 		} else {
 			if (world instanceof ServerLevel _level) {
 				ItemEntity entityToSpawn = new ItemEntity(_level, x, y, z, entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).saveArmor0);
@@ -100,6 +135,26 @@ public class VanishEffectExpiresProcedure {
 				entityToSpawn.setUnlimitedLifetime();
 				_level.addFreshEntity(entityToSpawn);
 			}
+			{
+				TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+				_vars.saveArmor0 = ItemStack.EMPTY;
+				_vars.syncPlayerVariables(entity);
+			}
+		}
+		{
+			TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+			_vars.saveArmorToughness = 0;
+			_vars.syncPlayerVariables(entity);
+		}
+		{
+			TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+			_vars.saveKnockbackResistance = 0;
+			_vars.syncPlayerVariables(entity);
+		}
+		{
+			TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+			_vars.saveStepHeight = 0;
+			_vars.syncPlayerVariables(entity);
 		}
 	}
 }

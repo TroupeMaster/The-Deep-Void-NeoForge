@@ -316,7 +316,9 @@ import net.mcreator.thedeepvoid.item.BoneMushItem;
 import net.mcreator.thedeepvoid.item.BoneLoafItem;
 import net.mcreator.thedeepvoid.item.BoneHoeItem;
 import net.mcreator.thedeepvoid.item.BoneCrawlerMoltPieceItem;
+import net.mcreator.thedeepvoid.item.BoneCrawlerFeedItem;
 import net.mcreator.thedeepvoid.item.BoneCrawlerEmbryoItem;
+import net.mcreator.thedeepvoid.item.BoneCrawlerClawItem;
 import net.mcreator.thedeepvoid.item.BoneCrawlerChitinItem;
 import net.mcreator.thedeepvoid.item.BoneClimbingPickItem;
 import net.mcreator.thedeepvoid.item.BoneBallItem;
@@ -1293,6 +1295,8 @@ public class TheDeepVoidModItems {
 	public static final DeferredHolder<Item, Item> RUNE_OF_VOID = REGISTRY.register("rune_of_void", RuneOfVoidItem::new);
 	public static final DeferredHolder<Item, Item> MENDING_STONE = REGISTRY.register("mending_stone", MendingStoneItem::new);
 	public static final DeferredHolder<Item, Item> EXPERIENCE_ORBS = REGISTRY.register("experience_orbs", ExperienceOrbsItem::new);
+	public static final DeferredHolder<Item, Item> BONE_CRAWLER_FEED = REGISTRY.register("bone_crawler_feed", BoneCrawlerFeedItem::new);
+	public static final DeferredHolder<Item, Item> BONE_CRAWLER_CLAW = REGISTRY.register("bone_crawler_claw", BoneCrawlerClawItem::new);
 
 	// Start of user code block custom items
 	// End of user code block custom items

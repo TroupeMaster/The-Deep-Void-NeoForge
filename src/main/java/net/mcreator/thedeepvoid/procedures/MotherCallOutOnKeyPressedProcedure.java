@@ -2,6 +2,7 @@ package net.mcreator.thedeepvoid.procedures;
 
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.entity.TamableAnimal;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -12,14 +13,14 @@ import net.minecraft.core.BlockPos;
 
 import net.mcreator.thedeepvoid.network.TheDeepVoidModVariables;
 import net.mcreator.thedeepvoid.init.TheDeepVoidModMobEffects;
-import net.mcreator.thedeepvoid.entity.TamedMotherBoneCrawlerEntity;
+import net.mcreator.thedeepvoid.entity.MotherBoneCrawlerEntity;
 
 public class MotherCallOutOnKeyPressedProcedure {
 	public static void execute(LevelAccessor world, double x, double y, double z, Entity entity) {
 		if (entity == null)
 			return;
 		if (entity.isPassenger()) {
-			if ((entity.getVehicle()) instanceof TamedMotherBoneCrawlerEntity) {
+			if ((entity.getVehicle()) instanceof MotherBoneCrawlerEntity && ((entity.getVehicle()) instanceof TamableAnimal _tamIsTamedBy && entity instanceof LivingEntity _livEnt ? _tamIsTamedBy.isOwnedBy(_livEnt) : false)) {
 				if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).motherCallOutCooldown == 0) {
 					{
 						TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);

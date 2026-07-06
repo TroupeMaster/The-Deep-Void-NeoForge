@@ -31,9 +31,6 @@ import net.mcreator.thedeepvoid.entity.VoidArrowEntity;
 import net.mcreator.thedeepvoid.entity.ThumperEntityEntity;
 import net.mcreator.thedeepvoid.entity.ThrowableIchorProjEntity;
 import net.mcreator.thedeepvoid.entity.TenebrisCultroEntity;
-import net.mcreator.thedeepvoid.entity.TamedMotherBoneCrawlerEntity;
-import net.mcreator.thedeepvoid.entity.TamedBoneCrawlerEntity;
-import net.mcreator.thedeepvoid.entity.TamedAlphaBoneCrawlerEntity;
 import net.mcreator.thedeepvoid.entity.SwarmerEntity;
 import net.mcreator.thedeepvoid.entity.SummonedShadowHandEntity;
 import net.mcreator.thedeepvoid.entity.SummonedHiveFangsEntity;
@@ -42,6 +39,7 @@ import net.mcreator.thedeepvoid.entity.SulfurTntEntityEntity;
 import net.mcreator.thedeepvoid.entity.SulfurFlareShotEntity;
 import net.mcreator.thedeepvoid.entity.SulfurBombProjEntity;
 import net.mcreator.thedeepvoid.entity.StalkerTreatThrownEntity;
+import net.mcreator.thedeepvoid.entity.StalkerJuvenileEntity;
 import net.mcreator.thedeepvoid.entity.StalkerEntity;
 import net.mcreator.thedeepvoid.entity.SporeSpewerEntity;
 import net.mcreator.thedeepvoid.entity.SpiteArrowEntity;
@@ -180,7 +178,6 @@ import net.mcreator.thedeepvoid.entity.BigShadeArrowEntity;
 import net.mcreator.thedeepvoid.entity.BigOverseerEntity;
 import net.mcreator.thedeepvoid.entity.BigEyeEntity;
 import net.mcreator.thedeepvoid.entity.BeholderEntity;
-import net.mcreator.thedeepvoid.entity.BabyBoneCrawlerNeutralEntity;
 import net.mcreator.thedeepvoid.entity.BabyBoneCrawlerEntity;
 import net.mcreator.thedeepvoid.entity.ApostleCloneEntity;
 import net.mcreator.thedeepvoid.entity.ApostleBossEntity;
@@ -245,15 +242,11 @@ public class TheDeepVoidModEntities {
 	public static final DeferredHolder<EntityType<?>, EntityType<BoneCrawlerEntity>> BONE_CRAWLER = register("bone_crawler",
 			EntityType.Builder.<BoneCrawlerEntity>of(BoneCrawlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
-					.sized(1.1f, 0.7f));
+					.sized(1.3f, 0.7f));
 	public static final DeferredHolder<EntityType<?>, EntityType<FoolEaterEntity>> FOOL_EATER = register("fool_eater",
 			EntityType.Builder.<FoolEaterEntity>of(FoolEaterEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(1f, 5.6f));
-	public static final DeferredHolder<EntityType<?>, EntityType<TamedBoneCrawlerEntity>> TAMED_BONE_CRAWLER = register("tamed_bone_crawler",
-			EntityType.Builder.<TamedBoneCrawlerEntity>of(TamedBoneCrawlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
-
-					.sized(0.8f, 0.5f));
 	public static final DeferredHolder<EntityType<?>, EntityType<LurkerEntity>> LURKER = register("lurker",
 			EntityType.Builder.<LurkerEntity>of(LurkerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
@@ -295,7 +288,7 @@ public class TheDeepVoidModEntities {
 	public static final DeferredHolder<EntityType<?>, EntityType<GooSpitterEntity>> GOO_SPITTER = register("goo_spitter",
 			EntityType.Builder.<GooSpitterEntity>of(GooSpitterEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
-					.sized(0.8f, 0.5f));
+					.sized(1.3f, 0.7f));
 	public static final DeferredHolder<EntityType<?>, EntityType<RoamerEntity>> ROAMER = register("roamer",
 			EntityType.Builder.<RoamerEntity>of(RoamerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
@@ -304,24 +297,12 @@ public class TheDeepVoidModEntities {
 			EntityType.Builder.<MotherBoneCrawlerEntity>of(MotherBoneCrawlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(2f, 2f));
-	public static final DeferredHolder<EntityType<?>, EntityType<TamedMotherBoneCrawlerEntity>> TAMED_MOTHER_BONE_CRAWLER = register("tamed_mother_bone_crawler",
-			EntityType.Builder.<TamedMotherBoneCrawlerEntity>of(TamedMotherBoneCrawlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
-
-					.sized(0.6f, 1.8f));
 	public static final DeferredHolder<EntityType<?>, EntityType<AlphaBoneCrawlerEntity>> ALPHA_BONE_CRAWLER = register("alpha_bone_crawler",
 			EntityType.Builder.<AlphaBoneCrawlerEntity>of(AlphaBoneCrawlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(1.6f, 1.5f));
-	public static final DeferredHolder<EntityType<?>, EntityType<TamedAlphaBoneCrawlerEntity>> TAMED_ALPHA_BONE_CRAWLER = register("tamed_alpha_bone_crawler",
-			EntityType.Builder.<TamedAlphaBoneCrawlerEntity>of(TamedAlphaBoneCrawlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
-
-					.sized(1.6f, 1.5f));
 	public static final DeferredHolder<EntityType<?>, EntityType<BabyBoneCrawlerEntity>> BABY_BONE_CRAWLER = register("baby_bone_crawler",
 			EntityType.Builder.<BabyBoneCrawlerEntity>of(BabyBoneCrawlerEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
-
-					.sized(0.8f, 0.5f));
-	public static final DeferredHolder<EntityType<?>, EntityType<BabyBoneCrawlerNeutralEntity>> BABY_BONE_CRAWLER_NEUTRAL = register("baby_bone_crawler_neutral",
-			EntityType.Builder.<BabyBoneCrawlerNeutralEntity>of(BabyBoneCrawlerNeutralEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(0.8f, 0.5f));
 	public static final DeferredHolder<EntityType<?>, EntityType<RottenCorpseEntity>> ROTTEN_CORPSE = register("rotten_corpse",
@@ -694,6 +675,8 @@ public class TheDeepVoidModEntities {
 			EntityType.Builder.<IchorFlameShotEntity>of(IchorFlameShotEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 	public static final DeferredHolder<EntityType<?>, EntityType<ThrowableIchorProjEntity>> THROWABLE_ICHOR_PROJ = register("throwable_ichor_proj",
 			EntityType.Builder.<ThrowableIchorProjEntity>of(ThrowableIchorProjEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
+	public static final DeferredHolder<EntityType<?>, EntityType<StalkerJuvenileEntity>> STALKER_JUVENILE = register("stalker_juvenile",
+			EntityType.Builder.<StalkerJuvenileEntity>of(StalkerJuvenileEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).fireImmune().sized(1.35f, 1.6f));
 
 	private static <T extends Entity> DeferredHolder<EntityType<?>, EntityType<T>> register(String registryname, EntityType.Builder<T> entityTypeBuilder) {
 		return REGISTRY.register(registryname, () -> (EntityType<T>) entityTypeBuilder.build(registryname));
@@ -714,7 +697,6 @@ public class TheDeepVoidModEntities {
 		MournerEntity.init(event);
 		BoneCrawlerEntity.init(event);
 		FoolEaterEntity.init(event);
-		TamedBoneCrawlerEntity.init(event);
 		LurkerEntity.init(event);
 		StalkerEntity.init(event);
 		AbductorEntity.init(event);
@@ -728,11 +710,8 @@ public class TheDeepVoidModEntities {
 		GooSpitterEntity.init(event);
 		RoamerEntity.init(event);
 		MotherBoneCrawlerEntity.init(event);
-		TamedMotherBoneCrawlerEntity.init(event);
 		AlphaBoneCrawlerEntity.init(event);
-		TamedAlphaBoneCrawlerEntity.init(event);
 		BabyBoneCrawlerEntity.init(event);
-		BabyBoneCrawlerNeutralEntity.init(event);
 		RottenCorpseEntity.init(event);
 		RottenCultMemberEntity.init(event);
 		EyekinEntity.init(event);
@@ -828,6 +807,7 @@ public class TheDeepVoidModEntities {
 		MadCultistEntity.init(event);
 		ExecutionerEntity.init(event);
 		ManiacEntity.init(event);
+		StalkerJuvenileEntity.init(event);
 	}
 
 	@SubscribeEvent
@@ -845,7 +825,6 @@ public class TheDeepVoidModEntities {
 		event.put(MOURNER.get(), MournerEntity.createAttributes().build());
 		event.put(BONE_CRAWLER.get(), BoneCrawlerEntity.createAttributes().build());
 		event.put(FOOL_EATER.get(), FoolEaterEntity.createAttributes().build());
-		event.put(TAMED_BONE_CRAWLER.get(), TamedBoneCrawlerEntity.createAttributes().build());
 		event.put(LURKER.get(), LurkerEntity.createAttributes().build());
 		event.put(STALKER.get(), StalkerEntity.createAttributes().build());
 		event.put(ABDUCTOR.get(), AbductorEntity.createAttributes().build());
@@ -859,11 +838,8 @@ public class TheDeepVoidModEntities {
 		event.put(GOO_SPITTER.get(), GooSpitterEntity.createAttributes().build());
 		event.put(ROAMER.get(), RoamerEntity.createAttributes().build());
 		event.put(MOTHER_BONE_CRAWLER.get(), MotherBoneCrawlerEntity.createAttributes().build());
-		event.put(TAMED_MOTHER_BONE_CRAWLER.get(), TamedMotherBoneCrawlerEntity.createAttributes().build());
 		event.put(ALPHA_BONE_CRAWLER.get(), AlphaBoneCrawlerEntity.createAttributes().build());
-		event.put(TAMED_ALPHA_BONE_CRAWLER.get(), TamedAlphaBoneCrawlerEntity.createAttributes().build());
 		event.put(BABY_BONE_CRAWLER.get(), BabyBoneCrawlerEntity.createAttributes().build());
-		event.put(BABY_BONE_CRAWLER_NEUTRAL.get(), BabyBoneCrawlerNeutralEntity.createAttributes().build());
 		event.put(ROTTEN_CORPSE.get(), RottenCorpseEntity.createAttributes().build());
 		event.put(ROTTEN_CULT_MEMBER.get(), RottenCultMemberEntity.createAttributes().build());
 		event.put(EYEKIN.get(), EyekinEntity.createAttributes().build());
@@ -959,5 +935,6 @@ public class TheDeepVoidModEntities {
 		event.put(MAD_CULTIST.get(), MadCultistEntity.createAttributes().build());
 		event.put(EXECUTIONER.get(), ExecutionerEntity.createAttributes().build());
 		event.put(MANIAC.get(), ManiacEntity.createAttributes().build());
+		event.put(STALKER_JUVENILE.get(), StalkerJuvenileEntity.createAttributes().build());
 	}
 }

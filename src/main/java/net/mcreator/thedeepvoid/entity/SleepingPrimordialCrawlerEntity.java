@@ -65,7 +65,7 @@ public class SleepingPrimordialCrawlerEntity extends Monster implements GeoEntit
 		super.defineSynchedData(builder);
 		builder.define(SHOOT, false);
 		builder.define(ANIMATION, "undefined");
-		builder.define(TEXTURE, "primordial_crawler");
+		builder.define(TEXTURE, "primordial_bone_crawler");
 	}
 
 	public void setTexture(String texture) {
