@@ -86,7 +86,6 @@ import net.mcreator.thedeepvoid.entity.MultipleEyesEntity;
 import net.mcreator.thedeepvoid.entity.MournerEntity;
 import net.mcreator.thedeepvoid.entity.MotherBoneCrawlerEntity;
 import net.mcreator.thedeepvoid.entity.MisanthropicHivemindEntity;
-import net.mcreator.thedeepvoid.entity.MimickingShadowEntity;
 import net.mcreator.thedeepvoid.entity.MimicEntity;
 import net.mcreator.thedeepvoid.entity.MaskedHunterEntity;
 import net.mcreator.thedeepvoid.entity.MarrowRootsSpawnEntity;
@@ -138,13 +137,15 @@ import net.mcreator.thedeepvoid.entity.FleshFangsEntity;
 import net.mcreator.thedeepvoid.entity.FleshCubeEntity;
 import net.mcreator.thedeepvoid.entity.FleshArrowEntity;
 import net.mcreator.thedeepvoid.entity.FlareEntity;
+import net.mcreator.thedeepvoid.entity.FalseHydraSingingEntity;
+import net.mcreator.thedeepvoid.entity.FalseHydraEntity;
+import net.mcreator.thedeepvoid.entity.FalseHydraArmEntity;
 import net.mcreator.thedeepvoid.entity.FallingCorpseEntity;
 import net.mcreator.thedeepvoid.entity.EyekinFlyingEntity;
 import net.mcreator.thedeepvoid.entity.EyekinEntity;
 import net.mcreator.thedeepvoid.entity.EyeOfTheWatcherEntity;
 import net.mcreator.thedeepvoid.entity.ExecutionerEntity;
 import net.mcreator.thedeepvoid.entity.EverhungerEntity;
-import net.mcreator.thedeepvoid.entity.ElderMimicEntity;
 import net.mcreator.thedeepvoid.entity.DoomingTombstoneEntity;
 import net.mcreator.thedeepvoid.entity.DevourerEntity;
 import net.mcreator.thedeepvoid.entity.DeathVultureEntity;
@@ -167,6 +168,7 @@ import net.mcreator.thedeepvoid.entity.BoneSawEntity;
 import net.mcreator.thedeepvoid.entity.BoneCrawlerEntity;
 import net.mcreator.thedeepvoid.entity.BoneCageEntity;
 import net.mcreator.thedeepvoid.entity.BoneCageClosedEntity;
+import net.mcreator.thedeepvoid.entity.BoneBoulderEntity;
 import net.mcreator.thedeepvoid.entity.BoneBlockadeEntity;
 import net.mcreator.thedeepvoid.entity.BoneBallProjectileEntity;
 import net.mcreator.thedeepvoid.entity.BogWalkerEntity;
@@ -511,10 +513,6 @@ public class TheDeepVoidModEntities {
 			EntityType.Builder.<SkullSmasherEntity>of(SkullSmasherEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
 					.sized(0.8f, 1.8f));
-	public static final DeferredHolder<EntityType<?>, EntityType<ElderMimicEntity>> ELDER_MIMIC = register("elder_mimic",
-			EntityType.Builder.<ElderMimicEntity>of(ElderMimicEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(80).setUpdateInterval(3)
-
-					.sized(0.6f, 1.8f));
 	public static final DeferredHolder<EntityType<?>, EntityType<ShadowArrowEntity>> SHADOW_ARROW = register("shadow_arrow",
 			EntityType.Builder.<ShadowArrowEntity>of(ShadowArrowEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 	public static final DeferredHolder<EntityType<?>, EntityType<BogWalkerEntity>> BOG_WALKER = register("bog_walker",
@@ -539,10 +537,6 @@ public class TheDeepVoidModEntities {
 					.sized(0.8f, 2.6f));
 	public static final DeferredHolder<EntityType<?>, EntityType<PlayerCageEntity>> PLAYER_CAGE = register("player_cage",
 			EntityType.Builder.<PlayerCageEntity>of(PlayerCageEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(1).setUpdateInterval(3).fireImmune().sized(0.9f, 1.9f));
-	public static final DeferredHolder<EntityType<?>, EntityType<MimickingShadowEntity>> MIMICKING_SHADOW = register("mimicking_shadow",
-			EntityType.Builder.<MimickingShadowEntity>of(MimickingShadowEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
-
-					.sized(0.6f, 1.8f));
 	public static final DeferredHolder<EntityType<?>, EntityType<SpiteArrowEntity>> SPITE_ARROW = register("spite_arrow",
 			EntityType.Builder.<SpiteArrowEntity>of(SpiteArrowEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 	public static final DeferredHolder<EntityType<?>, EntityType<GreaterXpBottleEntity>> GREATER_XP_BOTTLE = register("greater_xp_bottle",
@@ -677,6 +671,14 @@ public class TheDeepVoidModEntities {
 			EntityType.Builder.<ThrowableIchorProjEntity>of(ThrowableIchorProjEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 	public static final DeferredHolder<EntityType<?>, EntityType<StalkerJuvenileEntity>> STALKER_JUVENILE = register("stalker_juvenile",
 			EntityType.Builder.<StalkerJuvenileEntity>of(StalkerJuvenileEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).fireImmune().sized(1.35f, 1.6f));
+	public static final DeferredHolder<EntityType<?>, EntityType<FalseHydraEntity>> FALSE_HYDRA = register("false_hydra",
+			EntityType.Builder.<FalseHydraEntity>of(FalseHydraEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(128).setUpdateInterval(3).fireImmune().sized(3.4f, 4f));
+	public static final DeferredHolder<EntityType<?>, EntityType<FalseHydraArmEntity>> FALSE_HYDRA_ARM = register("false_hydra_arm",
+			EntityType.Builder.<FalseHydraArmEntity>of(FalseHydraArmEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).fireImmune().sized(1.4f, 3f));
+	public static final DeferredHolder<EntityType<?>, EntityType<FalseHydraSingingEntity>> FALSE_HYDRA_SINGING = register("false_hydra_singing",
+			EntityType.Builder.<FalseHydraSingingEntity>of(FalseHydraSingingEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).fireImmune().sized(1f, 1f));
+	public static final DeferredHolder<EntityType<?>, EntityType<BoneBoulderEntity>> BONE_BOULDER = register("bone_boulder",
+			EntityType.Builder.<BoneBoulderEntity>of(BoneBoulderEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 
 	private static <T extends Entity> DeferredHolder<EntityType<?>, EntityType<T>> register(String registryname, EntityType.Builder<T> entityTypeBuilder) {
 		return REGISTRY.register(registryname, () -> (EntityType<T>) entityTypeBuilder.build(registryname));
@@ -770,14 +772,12 @@ public class TheDeepVoidModEntities {
 		MimicEntity.init(event);
 		SawThrowerEntity.init(event);
 		SkullSmasherEntity.init(event);
-		ElderMimicEntity.init(event);
 		BogWalkerEntity.init(event);
 		PrimordialBoneCrawlerEntity.init(event);
 		HivemindTentaclesEntity.init(event);
 		PenitentEntity.init(event);
 		GaolerEntity.init(event);
 		PlayerCageEntity.init(event);
-		MimickingShadowEntity.init(event);
 		PrisonerEntity.init(event);
 		DarkSteelSawEntity.init(event);
 		PrisonGuardEntity.init(event);
@@ -808,6 +808,9 @@ public class TheDeepVoidModEntities {
 		ExecutionerEntity.init(event);
 		ManiacEntity.init(event);
 		StalkerJuvenileEntity.init(event);
+		FalseHydraEntity.init(event);
+		FalseHydraArmEntity.init(event);
+		FalseHydraSingingEntity.init(event);
 	}
 
 	@SubscribeEvent
@@ -898,14 +901,12 @@ public class TheDeepVoidModEntities {
 		event.put(MIMIC.get(), MimicEntity.createAttributes().build());
 		event.put(SAW_THROWER.get(), SawThrowerEntity.createAttributes().build());
 		event.put(SKULL_SMASHER.get(), SkullSmasherEntity.createAttributes().build());
-		event.put(ELDER_MIMIC.get(), ElderMimicEntity.createAttributes().build());
 		event.put(BOG_WALKER.get(), BogWalkerEntity.createAttributes().build());
 		event.put(PRIMORDIAL_BONE_CRAWLER.get(), PrimordialBoneCrawlerEntity.createAttributes().build());
 		event.put(HIVEMIND_TENTACLES.get(), HivemindTentaclesEntity.createAttributes().build());
 		event.put(PENITENT.get(), PenitentEntity.createAttributes().build());
 		event.put(GAOLER.get(), GaolerEntity.createAttributes().build());
 		event.put(PLAYER_CAGE.get(), PlayerCageEntity.createAttributes().build());
-		event.put(MIMICKING_SHADOW.get(), MimickingShadowEntity.createAttributes().build());
 		event.put(PRISONER.get(), PrisonerEntity.createAttributes().build());
 		event.put(DARK_STEEL_SAW.get(), DarkSteelSawEntity.createAttributes().build());
 		event.put(PRISON_GUARD.get(), PrisonGuardEntity.createAttributes().build());
@@ -936,5 +937,8 @@ public class TheDeepVoidModEntities {
 		event.put(EXECUTIONER.get(), ExecutionerEntity.createAttributes().build());
 		event.put(MANIAC.get(), ManiacEntity.createAttributes().build());
 		event.put(STALKER_JUVENILE.get(), StalkerJuvenileEntity.createAttributes().build());
+		event.put(FALSE_HYDRA.get(), FalseHydraEntity.createAttributes().build());
+		event.put(FALSE_HYDRA_ARM.get(), FalseHydraArmEntity.createAttributes().build());
+		event.put(FALSE_HYDRA_SINGING.get(), FalseHydraSingingEntity.createAttributes().build());
 	}
 }

@@ -12,7 +12,7 @@ import net.mcreator.thedeepvoid.entity.PrimordialBoneCrawlerEntity;
 import net.mcreator.thedeepvoid.entity.MisanthropicHivemindEntity;
 import net.mcreator.thedeepvoid.entity.HiveWatcherEntity;
 import net.mcreator.thedeepvoid.entity.FleshWormEntity;
-import net.mcreator.thedeepvoid.entity.ElderMimicEntity;
+import net.mcreator.thedeepvoid.entity.FalseHydraEntity;
 import net.mcreator.thedeepvoid.entity.ApostleBossEntity;
 
 import java.util.List;
@@ -93,7 +93,7 @@ public class WeaverBossMusicProcedure {
 						}
 					}
 				}
-			} else if (entity instanceof MisanthropicHivemindEntity || entity instanceof ElderMimicEntity || entity instanceof FleshWormEntity) {
+			} else if (entity instanceof MisanthropicHivemindEntity || entity instanceof FleshWormEntity) {
 				{
 					final Vec3 _center = new Vec3(x, y, z);
 					List<Entity> _entfound = world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(200 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList();
@@ -193,6 +193,41 @@ public class WeaverBossMusicProcedure {
 							{
 								TheDeepVoidModVariables.PlayerVariables _vars = entityiterator.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
 								_vars.MusicWait = 3600;
+								_vars.syncPlayerVariables(entityiterator);
+							}
+						}
+					}
+				}
+			} else if (entity instanceof FalseHydraEntity) {
+				{
+					final Vec3 _center = new Vec3(x, y, z);
+					List<Entity> _entfound = world.getEntitiesOfClass(Entity.class, new AABB(_center, _center).inflate(200 / 2d), e -> true).stream().sorted(Comparator.comparingDouble(_entcnd -> _entcnd.distanceToSqr(_center))).toList();
+					for (Entity entityiterator : _entfound) {
+						if (!entityiterator.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).MusicLock) {
+							{
+								TheDeepVoidModVariables.PlayerVariables _vars = entityiterator.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+								_vars.MusicLock = true;
+								_vars.syncPlayerVariables(entityiterator);
+							}
+							{
+								TheDeepVoidModVariables.PlayerVariables _vars = entityiterator.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+								_vars.MusicTick = 0;
+								_vars.syncPlayerVariables(entityiterator);
+							}
+							{
+								TheDeepVoidModVariables.PlayerVariables _vars = entityiterator.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+								_vars.MusicWait = 0;
+								_vars.syncPlayerVariables(entityiterator);
+							}
+							{
+								TheDeepVoidModVariables.PlayerVariables _vars = entityiterator.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+								_vars.MusicPlay = "slaughter";
+								_vars.syncPlayerVariables(entityiterator);
+							}
+						} else if (entityiterator.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).MusicReplace) {
+							{
+								TheDeepVoidModVariables.PlayerVariables _vars = entityiterator.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+								_vars.MusicWait = 3200;
 								_vars.syncPlayerVariables(entityiterator);
 							}
 						}

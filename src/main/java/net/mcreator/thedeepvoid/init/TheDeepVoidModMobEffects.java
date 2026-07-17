@@ -26,6 +26,7 @@ import net.mcreator.thedeepvoid.procedures.CallOfTheVoidEffectExpiresProcedure;
 import net.mcreator.thedeepvoid.procedures.BrokenArmorEffectExpiresProcedure;
 import net.mcreator.thedeepvoid.procedures.BloodBoilEffectExpiresProcedure;
 import net.mcreator.thedeepvoid.procedures.AmbrosiaWithdrawalEffectExpiresProcedure;
+import net.mcreator.thedeepvoid.procedures.AdaptedEffectExpiresProcedure;
 import net.mcreator.thedeepvoid.procedures.AbyssalMarkEffectExpiresProcedure;
 import net.mcreator.thedeepvoid.potion.WeaverCurseMobEffect;
 import net.mcreator.thedeepvoid.potion.VoidriumMarkMobEffect;
@@ -33,6 +34,7 @@ import net.mcreator.thedeepvoid.potion.VoidBlessingMobEffect;
 import net.mcreator.thedeepvoid.potion.VanishMobEffect;
 import net.mcreator.thedeepvoid.potion.TributeToTheVoidMobEffect;
 import net.mcreator.thedeepvoid.potion.TrembleMobEffect;
+import net.mcreator.thedeepvoid.potion.TerrorMobEffect;
 import net.mcreator.thedeepvoid.potion.StickyMobEffect;
 import net.mcreator.thedeepvoid.potion.StareMobEffect;
 import net.mcreator.thedeepvoid.potion.RottenHeartMobEffect;
@@ -52,11 +54,14 @@ import net.mcreator.thedeepvoid.potion.LacerationMobEffect;
 import net.mcreator.thedeepvoid.potion.IchorBurnMobEffect;
 import net.mcreator.thedeepvoid.potion.HexedMobEffect;
 import net.mcreator.thedeepvoid.potion.HeavyMobEffect;
+import net.mcreator.thedeepvoid.potion.HandsOfTheAberrationMobEffect;
 import net.mcreator.thedeepvoid.potion.HallucinateMobEffect;
 import net.mcreator.thedeepvoid.potion.GoldenBloodMobEffect;
+import net.mcreator.thedeepvoid.potion.GluttonyMobEffect;
 import net.mcreator.thedeepvoid.potion.FixationMobEffect;
 import net.mcreator.thedeepvoid.potion.ExperiencedMobEffect;
 import net.mcreator.thedeepvoid.potion.DoomMobEffect;
+import net.mcreator.thedeepvoid.potion.DominateMobEffect;
 import net.mcreator.thedeepvoid.potion.DistractedMobEffect;
 import net.mcreator.thedeepvoid.potion.DecompositionMobEffect;
 import net.mcreator.thedeepvoid.potion.DebilitatedMobEffect;
@@ -72,6 +77,8 @@ import net.mcreator.thedeepvoid.potion.BrainFogMobEffect;
 import net.mcreator.thedeepvoid.potion.BlossomMobEffect;
 import net.mcreator.thedeepvoid.potion.BloodBoilMobEffect;
 import net.mcreator.thedeepvoid.potion.AmbrosiaWithdrawalMobEffect;
+import net.mcreator.thedeepvoid.potion.AdaptiveMobEffect;
+import net.mcreator.thedeepvoid.potion.AdaptedMobEffect;
 import net.mcreator.thedeepvoid.potion.AbyssalMarkMobEffect;
 import net.mcreator.thedeepvoid.TheDeepVoidMod;
 
@@ -124,6 +131,12 @@ public class TheDeepVoidModMobEffects {
 	public static final DeferredHolder<MobEffect, MobEffect> BRAIN_FOG = REGISTRY.register("brain_fog", () -> new BrainFogMobEffect());
 	public static final DeferredHolder<MobEffect, MobEffect> TRIBUTE_TO_THE_VOID = REGISTRY.register("tribute_to_the_void", () -> new TributeToTheVoidMobEffect());
 	public static final DeferredHolder<MobEffect, MobEffect> STICKY = REGISTRY.register("sticky", () -> new StickyMobEffect());
+	public static final DeferredHolder<MobEffect, MobEffect> GLUTTONY = REGISTRY.register("gluttony", () -> new GluttonyMobEffect());
+	public static final DeferredHolder<MobEffect, MobEffect> DOMINATE = REGISTRY.register("dominate", () -> new DominateMobEffect());
+	public static final DeferredHolder<MobEffect, MobEffect> ADAPTIVE = REGISTRY.register("adaptive", () -> new AdaptiveMobEffect());
+	public static final DeferredHolder<MobEffect, MobEffect> TERROR = REGISTRY.register("terror", () -> new TerrorMobEffect());
+	public static final DeferredHolder<MobEffect, MobEffect> HANDS_OF_THE_ABERRATION = REGISTRY.register("hands_of_the_aberration", () -> new HandsOfTheAberrationMobEffect());
+	public static final DeferredHolder<MobEffect, MobEffect> ADAPTED = REGISTRY.register("adapted", () -> new AdaptedMobEffect());
 
 	@SubscribeEvent
 	public static void onEffectRemoved(MobEffectEvent.Remove event) {
@@ -166,6 +179,8 @@ public class TheDeepVoidModMobEffects {
 			ParasitizedEffectExpiresProcedure.execute(entity.level(), entity);
 		} else if (effectInstance.getEffect().is(ABYSSAL_MARK)) {
 			AbyssalMarkEffectExpiresProcedure.execute(entity.level(), entity);
+		} else if (effectInstance.getEffect().is(ADAPTED)) {
+			AdaptedEffectExpiresProcedure.execute(entity);
 		}
 	}
 }

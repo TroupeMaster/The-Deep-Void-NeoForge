@@ -60,4 +60,6 @@ public class TheDeepVoidModParticleTypes {
 	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> FORGETFUL_FOG = REGISTRY.register("forgetful_fog", () -> new SimpleParticleType(false));
 	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> BRAIN_PIECE = REGISTRY.register("brain_piece", () -> new SimpleParticleType(true));
 	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> LASTING_BLOOD = REGISTRY.register("lasting_blood", () -> new SimpleParticleType(true));
+	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> HYDRA_SWEEP = REGISTRY.register("hydra_sweep", () -> new SimpleParticleType(true));
+	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> ABERRATION_HAND = REGISTRY.register("aberration_hand", () -> new SimpleParticleType(true));
 }

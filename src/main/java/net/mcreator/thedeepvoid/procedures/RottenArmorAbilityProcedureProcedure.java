@@ -108,5 +108,14 @@ public class RottenArmorAbilityProcedureProcedure {
 			if (entity instanceof Player _player && !_player.level().isClientSide())
 				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).gunslingerArmorAbility))), true);
 		}
+		if (entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).sentientArmorAbility != 0) {
+			{
+				TheDeepVoidModVariables.PlayerVariables _vars = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES);
+				_vars.sentientArmorAbility = entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).sentientArmorAbility - 1;
+				_vars.syncPlayerVariables(entity);
+			}
+			if (entity instanceof Player _player && !_player.level().isClientSide())
+				_player.displayClientMessage(Component.literal((new java.text.DecimalFormat("##").format(entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).sentientArmorAbility))), true);
+		}
 	}
 }

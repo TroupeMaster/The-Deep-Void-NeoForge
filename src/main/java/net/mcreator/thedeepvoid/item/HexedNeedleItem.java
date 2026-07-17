@@ -27,7 +27,7 @@ public class HexedNeedleItem extends Item {
 	@OnlyIn(Dist.CLIENT)
 	public void appendHoverText(ItemStack itemstack, Item.TooltipContext context, List<Component> list, TooltipFlag flag) {
 		super.appendHoverText(itemstack, context, list, flag);
-		list.add(Component.literal("\u00A74Hexed I (01:00)"));
+		list.add(Component.literal("\u00A7cHexed I (01:00)"));
 	}
 
 	@Override

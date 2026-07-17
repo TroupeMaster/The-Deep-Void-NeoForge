@@ -42,6 +42,8 @@ public class PlayBossMusicProcedure {
 				PlayMusicTheHauntProcedure.execute(world, x, y, z, entity);
 			} else if ((entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).MusicPlay).equals("monsters_lair")) {
 				PlayMusicMonstersLairProcedure.execute(world, x, y, z, entity);
+			} else if ((entity.getData(TheDeepVoidModVariables.PLAYER_VARIABLES).MusicPlay).equals("slaughter")) {
+				PlayMusicSlaughterProcedure.execute(world, x, y, z, entity);
 			}
 		}
 	}

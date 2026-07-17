@@ -19,7 +19,7 @@ public class BrainFogMobEffect extends MobEffect {
 
 	@Override
 	public boolean applyEffectTick(LivingEntity entity, int amplifier) {
-		BrainFogOnEffectActiveTickProcedure.execute(entity);
+		BrainFogOnEffectActiveTickProcedure.execute(entity.level(), entity.getX(), entity.getY(), entity.getZ(), entity);
 		return super.applyEffectTick(entity, amplifier);
 	}
 }
