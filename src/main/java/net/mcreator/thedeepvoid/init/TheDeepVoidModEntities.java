@@ -39,7 +39,6 @@ import net.mcreator.thedeepvoid.entity.SulfurTntEntityEntity;
 import net.mcreator.thedeepvoid.entity.SulfurFlareShotEntity;
 import net.mcreator.thedeepvoid.entity.SulfurBombProjEntity;
 import net.mcreator.thedeepvoid.entity.StalkerTreatThrownEntity;
-import net.mcreator.thedeepvoid.entity.StalkerJuvenileEntity;
 import net.mcreator.thedeepvoid.entity.StalkerEntity;
 import net.mcreator.thedeepvoid.entity.SporeSpewerEntity;
 import net.mcreator.thedeepvoid.entity.SpiteArrowEntity;
@@ -669,8 +668,6 @@ public class TheDeepVoidModEntities {
 			EntityType.Builder.<IchorFlameShotEntity>of(IchorFlameShotEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
 	public static final DeferredHolder<EntityType<?>, EntityType<ThrowableIchorProjEntity>> THROWABLE_ICHOR_PROJ = register("throwable_ichor_proj",
 			EntityType.Builder.<ThrowableIchorProjEntity>of(ThrowableIchorProjEntity::new, MobCategory.MISC).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(1).sized(0.5f, 0.5f));
-	public static final DeferredHolder<EntityType<?>, EntityType<StalkerJuvenileEntity>> STALKER_JUVENILE = register("stalker_juvenile",
-			EntityType.Builder.<StalkerJuvenileEntity>of(StalkerJuvenileEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3).fireImmune().sized(1.35f, 1.6f));
 	public static final DeferredHolder<EntityType<?>, EntityType<FalseHydraEntity>> FALSE_HYDRA = register("false_hydra",
 			EntityType.Builder.<FalseHydraEntity>of(FalseHydraEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(128).setUpdateInterval(3).fireImmune().sized(3.4f, 4f));
 	public static final DeferredHolder<EntityType<?>, EntityType<FalseHydraArmEntity>> FALSE_HYDRA_ARM = register("false_hydra_arm",
@@ -807,7 +804,6 @@ public class TheDeepVoidModEntities {
 		MadCultistEntity.init(event);
 		ExecutionerEntity.init(event);
 		ManiacEntity.init(event);
-		StalkerJuvenileEntity.init(event);
 		FalseHydraEntity.init(event);
 		FalseHydraArmEntity.init(event);
 		FalseHydraSingingEntity.init(event);
@@ -936,7 +932,6 @@ public class TheDeepVoidModEntities {
 		event.put(MAD_CULTIST.get(), MadCultistEntity.createAttributes().build());
 		event.put(EXECUTIONER.get(), ExecutionerEntity.createAttributes().build());
 		event.put(MANIAC.get(), ManiacEntity.createAttributes().build());
-		event.put(STALKER_JUVENILE.get(), StalkerJuvenileEntity.createAttributes().build());
 		event.put(FALSE_HYDRA.get(), FalseHydraEntity.createAttributes().build());
 		event.put(FALSE_HYDRA_ARM.get(), FalseHydraArmEntity.createAttributes().build());
 		event.put(FALSE_HYDRA_SINGING.get(), FalseHydraSingingEntity.createAttributes().build());

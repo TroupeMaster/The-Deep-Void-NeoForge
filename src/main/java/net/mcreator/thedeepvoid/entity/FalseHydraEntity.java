@@ -61,8 +61,8 @@ public class FalseHydraEntity extends Monster implements GeoEntity {
 	public static final EntityDataAccessor<Boolean> DATA_volley = SynchedEntityData.defineId(FalseHydraEntity.class, EntityDataSerializers.BOOLEAN);
 	public static final EntityDataAccessor<Boolean> DATA_dying = SynchedEntityData.defineId(FalseHydraEntity.class, EntityDataSerializers.BOOLEAN);
 	public static final EntityDataAccessor<Integer> DATA_laugh = SynchedEntityData.defineId(FalseHydraEntity.class, EntityDataSerializers.INT);
-	public static final EntityDataAccessor<Integer> DATA_baseHealth = SynchedEntityData.defineId(FalseHydraEntity.class, EntityDataSerializers.INT);
 	public static final EntityDataAccessor<Integer> DATA_playerCount = SynchedEntityData.defineId(FalseHydraEntity.class, EntityDataSerializers.INT);
+	public static final EntityDataAccessor<Integer> DATA_baseHealth = SynchedEntityData.defineId(FalseHydraEntity.class, EntityDataSerializers.INT);
 	private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
 	private boolean swinging;
 	private boolean lastloop;
@@ -88,8 +88,8 @@ public class FalseHydraEntity extends Monster implements GeoEntity {
 		builder.define(DATA_volley, false);
 		builder.define(DATA_dying, false);
 		builder.define(DATA_laugh, 0);
-		builder.define(DATA_baseHealth, 0);
 		builder.define(DATA_playerCount, 0);
+		builder.define(DATA_baseHealth, 0);
 	}
 
 	public void setTexture(String texture) {
@@ -182,8 +182,8 @@ public class FalseHydraEntity extends Monster implements GeoEntity {
 		compound.putBoolean("Datavolley", this.entityData.get(DATA_volley));
 		compound.putBoolean("Datadying", this.entityData.get(DATA_dying));
 		compound.putInt("Datalaugh", this.entityData.get(DATA_laugh));
-		compound.putInt("DatabaseHealth", this.entityData.get(DATA_baseHealth));
 		compound.putInt("DataplayerCount", this.entityData.get(DATA_playerCount));
+		compound.putInt("DatabaseHealth", this.entityData.get(DATA_baseHealth));
 	}
 
 	@Override
@@ -201,10 +201,10 @@ public class FalseHydraEntity extends Monster implements GeoEntity {
 			this.entityData.set(DATA_dying, compound.getBoolean("Datadying"));
 		if (compound.contains("Datalaugh"))
 			this.entityData.set(DATA_laugh, compound.getInt("Datalaugh"));
-		if (compound.contains("DatabaseHealth"))
-			this.entityData.set(DATA_baseHealth, compound.getInt("DatabaseHealth"));
 		if (compound.contains("DataplayerCount"))
 			this.entityData.set(DATA_playerCount, compound.getInt("DataplayerCount"));
+		if (compound.contains("DatabaseHealth"))
+			this.entityData.set(DATA_baseHealth, compound.getInt("DatabaseHealth"));
 	}
 
 	@Override

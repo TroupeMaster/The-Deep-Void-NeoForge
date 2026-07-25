@@ -17,11 +17,14 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.entity.Entity;
 import net.minecraft.network.chat.Component;
 import net.minecraft.core.Direction;
 import net.minecraft.core.BlockPos;
+import net.minecraft.client.Minecraft;
 
 import net.mcreator.thedeepvoid.procedures.VoidEffigyRedstoneOnProcedure;
+import net.mcreator.thedeepvoid.procedures.VoidEffigyDescriptionProcedure;
 
 import java.util.List;
 
@@ -34,7 +37,8 @@ public class VoidEffigyBlock extends Block {
 	@OnlyIn(Dist.CLIENT)
 	public void appendHoverText(ItemStack itemstack, Item.TooltipContext context, List<Component> list, TooltipFlag flag) {
 		super.appendHoverText(itemstack, context, list, flag);
-		list.add(Component.literal("\u00A77Gives Void's Blessing to all nearby Players when activated with redstone"));
+		Entity entity = itemstack.getEntityRepresentation() != null ? itemstack.getEntityRepresentation() : Minecraft.getInstance().player;
+		list.add(Component.literal(VoidEffigyDescriptionProcedure.execute()));
 	}
 
 	@Override

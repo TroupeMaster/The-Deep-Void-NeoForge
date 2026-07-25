@@ -215,6 +215,7 @@ import net.mcreator.thedeepvoid.block.HeadOfTheWeaverBlock;
 import net.mcreator.thedeepvoid.block.HeadOfThePrimordialCrawlerBlock;
 import net.mcreator.thedeepvoid.block.HeadOfTheHunterBlock;
 import net.mcreator.thedeepvoid.block.HeadOfTheHivemindBlock;
+import net.mcreator.thedeepvoid.block.HeadOfTheFalseHydraBlock;
 import net.mcreator.thedeepvoid.block.HeadOfTheApostleBlock;
 import net.mcreator.thedeepvoid.block.HardFleshStairsBlock;
 import net.mcreator.thedeepvoid.block.HardFleshSlabBlock;
@@ -915,6 +916,7 @@ public class TheDeepVoidModBlocks {
 	public static final DeferredHolder<Block, Block> GLOOM_VINES = REGISTRY.register("gloom_vines", GloomVinesBlock::new);
 	public static final DeferredHolder<Block, Block> LIVING_GLOOM_VINES = REGISTRY.register("living_gloom_vines", LivingGloomVinesBlock::new);
 	public static final DeferredHolder<Block, Block> GLOOM_WITNESS_SAPLING = REGISTRY.register("gloom_witness_sapling", GloomWitnessSaplingBlock::new);
+	public static final DeferredHolder<Block, Block> HEAD_OF_THE_FALSE_HYDRA = REGISTRY.register("head_of_the_false_hydra", HeadOfTheFalseHydraBlock::new);
 	// Start of user code block custom blocks
 	// End of user code block custom blocks
 }
